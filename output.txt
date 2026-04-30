@@ -1,0 +1,346 @@
+====================
+Processing: MSG-001
+Result: {
+  category: 'BOOKING',
+  priority: 'P3',
+  route_to: 'Dispatch',
+  draft_reply: "Hi Sarah — got your message about the dripping cold tap in the upstairs ensuite. We'll have someone call you back within the day to lock in a time to take a look. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'Customer is requesting a booking for a minor plumbing issue (dripping tap). Not urgent, no safety risk, so P3. Routed to Dispatch as a standard booking.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-002
+Result: {
+  category: 'EMERGENCY',
+  priority: 'P1',
+  route_to: 'Dispatch',
+  draft_reply: "Hi Tom — that sounds like an active leak, so we're treating it as urgent. If you can, shut off the main water supply to the house while you wait. Someone will call you within the hour to get a plumber on the way. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'Active water leak through ceiling poses property damage risk — classified EMERGENCY and P1 per rules. Routed to Dispatch for immediate response. Clear actionable emergency, so no human review needed.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-003
+Result: {
+  category: 'OUT_OF_SCOPE',
+  priority: 'P3',
+  route_to: 'Customer Care',
+  draft_reply: "Hi Mei Lin — thanks for the message about gutter cleaning in Lane Cove. Unfortunately that's not a service we offer, but someone will follow up within 1 business day to point you in the right direction. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'Gutter cleaning is explicitly out of scope per the rules. Straightforward case, no human review needed.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-004
+Result: {
+  category: 'COMPLAINT',
+  priority: 'P2',
+  route_to: 'Customer Care',
+  draft_reply: "Hi Daniel — sorry to hear the invoice on INV-44821 came in higher than what you were quoted. We'll have someone review the quote versus the surcharge and call you back within 1 business day to sort this out properly. — The Northwind team",
+  needs_human_review: true,
+  reasoning: 'Customer is clearly unhappy about a billing discrepancy ($150 over quote) and has mentioned leaving a review, showing frustration. Classified as COMPLAINT with P2 due to tone and threat of public review. Secondary billing dispute noted; human review needed.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: false,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-005
+Result: {
+  category: 'QUOTE',
+  priority: 'P3',
+  route_to: 'Sales',
+  draft_reply: 'Hi Priya — got your note about installing a home EV charger at the Chatswood place. Someone will be in touch within 1 business day with a quote and current lead times. — The Northwind team',
+  needs_human_review: false,
+  reasoning: 'Standard quote request for EV charger installation at a single residential property. Clear scope and tone, no complaint or ambiguity, so routed to Sales at P3.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-006
+Result: {
+  category: 'EMERGENCY',
+  priority: 'P1',
+  route_to: 'Dispatch',
+  draft_reply: "Hi Kevin — sorry to hear you've woken up with no hot water, especially with the kids and the cold weather. Someone will call you within the hour to arrange a same-day visit to your place in Hornsby. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'No hot water in cold weather with young children qualifies as an emergency under the P1 rule. Routed to Dispatch for same-day response. Request is clear and actionable, no human review needed.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-007
+Result: {
+  category: 'OUT_OF_SCOPE',
+  priority: 'P3',
+  route_to: 'Customer Care',
+  draft_reply: "Hi Rachel — sorry to hear about the dishwasher trouble. Appliance repairs aren't something we handle, so you'll want to contact a Bosch-authorised technician directly. Someone from our team will follow up within 1 business day in case we can point you in the right direction. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'Appliance repair (dishwasher) is explicitly out of scope per edge case rules. Straightforward OUT_OF_SCOPE case, so no human review required.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: false
+}
+
+====================
+Processing: MSG-008
+Result: {
+  category: 'QUOTE',
+  priority: 'P3',
+  route_to: 'Sales',
+  draft_reply: "Hi Alex — thanks for the details on the Cremorne bathroom reno. This is the sort of job we can take on; someone from our team will call you within 1 business day to discuss the scope and arrange the written quote. Feel free to have the architect's plans ready to send through. — The Northwind team",
+  needs_human_review: true,
+  reasoning: 'Customer is requesting a written quote for bathroom renovation plumbing work, so category is QUOTE and routed to Sales. Scope includes multiple rough-ins and toilet relocation, which may be higher-value work and benefits from human review.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-009
+Result: {
+  category: 'BOOKING',
+  priority: 'P2',
+  route_to: 'Dispatch',
+  draft_reply: "Hi Linda — sorry to hear the ducted heater is blowing cold air. We'll have someone call you within the day to arrange a visit tomorrow. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'Customer is requesting a booking for a non-working heater. HVAC issues are never P1 per rules; essential function lost makes this P2. Straightforward booking, no human review needed.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-010
+Result: {
+  category: 'QUOTE',
+  priority: 'P3',
+  route_to: 'Sales',
+  draft_reply: 'Hi Marcus — thanks for the details on the 8-unit block in North Sydney. Servicing split-systems across a residential strata is something we can look at, and someone from our sales team will call you within 1 business day to scope the job and put pricing together. — The Northwind team',
+  needs_human_review: true,
+  reasoning: 'Multi-unit strata job with residential units classifies as QUOTE per edge case rule. Needs human review due to ambiguous scope and potential high-value work across 8 units.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-011
+Result: {
+  category: 'OUT_OF_SCOPE',
+  priority: 'P3',
+  route_to: 'Customer Care',
+  draft_reply: "Hi Jess — thanks for thinking of us, but solar panel installation isn't something we offer at Northwind. Someone will follow up within 1 business day to point you toward a suitable local installer. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'Solar services are explicitly out of scope per the rules. Straightforward OUT_OF_SCOPE case, so no human review needed.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-012
+Result: {
+  category: 'BOOKING',
+  priority: 'P3',
+  route_to: 'Dispatch',
+  draft_reply: 'Hi George — no worries about needing to move the hot water service on the 18th. Someone will call you back within the day to shift it to the afternoon or over to the 19th, whichever suits best. — The Northwind team',
+  needs_human_review: false,
+  reasoning: 'Customer is rescheduling an existing booking, which is classified as BOOKING and routed to Dispatch. No urgency or complaint tone, so P3 and no human review needed.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-013
+Result: {
+  category: 'OUT_OF_SCOPE',
+  priority: 'P3',
+  route_to: 'Customer Care',
+  draft_reply: 'We received your webform submission but the message came through as test content only. Someone will follow up within 1 business day to check if you meant to send a real request.',
+  needs_human_review: true,
+  reasoning: "Message appears to be invalid test content ('asdf asdf test test') with no actionable service request. Flagged for human review as the message is unclear and may be spam or a mis-sent form."
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-014
+Result: {
+  category: 'EMERGENCY',
+  priority: 'P1',
+  route_to: 'Dispatch',
+  draft_reply: "Hi Hannah — a burning smell and warm power point is a serious electrical hazard, so we're treating this as urgent. You've done exactly the right thing isolating the circuit at the switchboard, please leave it off until we arrive. Someone will call you within the hour to get a licensed electrician out to Lindfield. — The Northwind team",
+  needs_human_review: false,
+  reasoning: 'Burning smell and warm power point is an active electrical hazard, which per the rules is an EMERGENCY and always P1. Clear and actionable, so no human review needed; routed to Dispatch.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-015
+Result: {
+  category: 'BILLING',
+  priority: 'P3',
+  route_to: 'Accounts',
+  draft_reply: 'Hi Ben — got your note about INV-44903 and the bank transfer you sent last Friday with reference NW44903. Someone from accounts will check against our records and follow up within 1 business day to confirm receipt and update the portal. — The Northwind team',
+  needs_human_review: true,
+  reasoning: "Billing query involving a possible payment mismatch between the customer's transfer and the portal status. Flagged for human review as it is a payment dispute requiring reconciliation."
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: false
+}
+
+====================
+Processing: MSG-016
+Result: {
+  category: 'QUOTE',
+  priority: 'P3',
+  route_to: 'Sales',
+  draft_reply: 'Hi Olivia — got your message about quoting a switchboard upgrade at your Bondi place, plus a ducted aircon system at the same visit. Someone will call you within 1 business day to organise a time for both. — The Northwind team',
+  needs_human_review: true,
+  reasoning: 'Quote request for switchboard upgrade (primary) plus ducted aircon (secondary). Multiple requests requiring coordination and potentially high-value work, so flagged for human review.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-017
+Result: {
+  category: 'COMPLAINT',
+  priority: 'P2',
+  route_to: 'Customer Care',
+  draft_reply: "Hi Robert — we're sorry to hear about the boot prints and the way your wife was spoken to on Wednesday. That's not the standard we expect, and someone from our team will call you within the day to talk it through properly. — The Northwind team",
+  needs_human_review: true,
+  reasoning: 'Customer is clearly dissatisfied with plumber conduct and wants a conversation about it, which is a complaint with evident frustration (P2). Routed to Customer Care and flagged for human review due to complaint tone.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-018
+Result: {
+  category: 'EMERGENCY',
+  priority: 'P1',
+  route_to: 'Dispatch',
+  draft_reply: 'Got your message about water coming from the hot water heater in Parramatta. Someone will call you within the hour to get a plumber out to you. In the meantime, if you can safely turn off the water supply to the heater, please do so. — The Northwind team',
+  needs_human_review: true,
+  reasoning: 'Active water leak from hot water heater is an EMERGENCY (P1) routed to Dispatch. Message is in Spanish, so flagging for human review per non-English rule.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-019
+Result: {
+  category: 'BILLING',
+  priority: 'P3',
+  route_to: 'Accounts',
+  draft_reply: "Hi Catherine — thanks for the note about the $720 deposit refund on job NW-31288. We'll have our accounts team look into why it hasn't come through yet and follow up with you within 1 business day. Sorry for the delay on this one. — The Northwind team",
+  needs_human_review: true,
+  reasoning: 'Billing issue involving a disputed/missing refund that was previously confirmed, so accounts needs to investigate. Calm tone so P3, but flagged for human review due to the missing payment dispute.'
+}
+Compare: {
+  category: true,
+  priority: false,
+  route_to: true,
+  needs_human_review: true
+}
+
+====================
+Processing: MSG-020
+Result: {
+  category: 'QUOTE',
+  priority: 'P3',
+  route_to: 'Sales',
+  draft_reply: 'Hi Nathan — got your note about installing a split system in your Glebe home office, and thanks for flagging the exposed brick wall up front. Someone will call you within 1 business day to talk through the process and arrange a site visit so we can give you an accurate quote. — The Northwind team',
+  needs_human_review: false,
+  reasoning: 'Customer is asking for a price/process for a new split system install, which is a standard quote request. Exposed brick may affect install but is a normal site-visit consideration, not a complication requiring escalation. Routed to Sales at P3.'
+}
+Compare: {
+  category: true,
+  priority: true,
+  route_to: true,
+  needs_human_review: true
+}
+
+====== FINAL RESULT ======
+Strict Accuracy: 0.8
+category: 1
+priority: 0.95
+route_to: 0.95
+needs_human_review: 0.9
